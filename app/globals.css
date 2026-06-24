@@ -1,0 +1,415 @@
+@import "tailwindcss";
+
+:root {
+  --dark-bg:       #080E1A;
+  --surface:       #0F1828;
+  --surface-2:     #151F35;
+  --cream-bg:      #FAF5E7;
+  --cream-surface: #FEF9F0;
+  --navy:          #1C2F54;
+  --green-bg:      #0A1F14;
+  --gold:          #C8A84B;
+  --gold-hover:    #D4AE52;
+  --border:        #1E2D48;
+  --text-light:    #EEF2F8;
+  --text-muted:    #A8B8D0;
+  --text-dark:     #0B1628;
+  --text-dim:      #3A4A62;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  cursor: default !important;
+}
+
+a, button, select, input, textarea, [role="button"] {
+  cursor: pointer !important;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Manrope', sans-serif;
+  background: var(--dark-bg);
+  color: var(--text-light);
+  overflow-x: hidden;
+}
+
+/* Scroll reveal base */
+.reveal {
+  opacity: 0;
+  transform: translateY(32px);
+  transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+}
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Section eyebrow label */
+.eyebrow {
+  font-family: 'Manrope', sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold);
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+.eyebrow::before {
+  content: '';
+  display: block;
+  width: 2px;
+  height: 14px;
+  background: var(--gold);
+  border-radius: 2px;
+}
+
+/* Gold shimmer animation */
+@keyframes shimmer-gold {
+  0%   { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
+
+.gold-shimmer {
+  background: linear-gradient(90deg, var(--gold) 0%, #F0D080 40%, var(--gold) 60%, #B8902A 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: shimmer-gold 4s linear infinite;
+}
+
+/* Floating particles */
+@keyframes float-particle {
+  0%   { transform: translate(0, 0) scale(1); opacity: 0.3; }
+  25%  { opacity: 0.6; }
+  50%  { transform: translate(var(--tx), var(--ty)) scale(1.2); opacity: 0.4; }
+  75%  { opacity: 0.5; }
+  100% { transform: translate(0, 0) scale(1); opacity: 0.3; }
+}
+
+.particle {
+  position: absolute;
+  width: 2px;
+  height: 2px;
+  border-radius: 50%;
+  background: var(--gold);
+  animation: float-particle var(--duration) ease-in-out infinite;
+  animation-delay: var(--delay);
+}
+
+/* Ticker marquee */
+@keyframes marquee {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+.marquee-track {
+  animation: marquee 20s linear infinite;
+  display: flex;
+  white-space: nowrap;
+}
+
+/* Blinking cursor */
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0; }
+}
+.blink {
+  animation: blink 1s step-end infinite;
+}
+
+/* Gold pulse arrows */
+@keyframes pulse-gold {
+  0%, 100% { opacity: 0.35; }
+  50%       { opacity: 1; }
+}
+
+/* Grid background */
+.grid-bg {
+  background-image:
+    linear-gradient(rgba(200,168,75,0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(200,168,75,0.04) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* Diagonal section clip */
+.clip-top {
+  clip-path: polygon(0 4%, 100% 0, 100% 100%, 0 100%);
+  margin-top: -60px;
+  padding-top: 100px;
+}
+.clip-top-dark {
+  clip-path: polygon(0 0, 100% 4%, 100% 100%, 0 100%);
+  margin-top: -60px;
+  padding-top: 100px;
+}
+
+/* Card hover gold line */
+.card-gold-line::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: var(--gold);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  border-radius: 16px 16px 0 0;
+}
+.card-gold-line:hover::before {
+  transform: scaleX(1);
+}
+
+/* Pricing toggle */
+.toggle-active {
+  background: var(--gold);
+  color: var(--dark-bg);
+}
+
+/* Progress bar */
+@keyframes fill-bar {
+  from { width: 0%; }
+  to   { width: 100%; }
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: var(--dark-bg); }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 2px; }
+::-webkit-scrollbar-thumb:hover { background: var(--gold); }
+
+/* Hero: card float */
+@keyframes float-card {
+  0%, 100% { transform: translateY(0px); }
+  50%       { transform: translateY(-9px); }
+}
+
+/* Hero: staggered element entry */
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(22px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Hero: warning file row pulse */
+@keyframes warn-row {
+  0%, 100% { background-color: rgba(192,57,43,0.04); }
+  50%       { background-color: rgba(192,57,43,0.12); }
+}
+
+/* Hero: divider arrow glow */
+@keyframes arrow-glow {
+  0%, 100% { box-shadow: 0 0 10px rgba(200,168,75,0.25), 0 4px 14px rgba(0,0,0,0.4); }
+  50%       { box-shadow: 0 0 26px rgba(200,168,75,0.65), 0 0 48px rgba(200,168,75,0.18), 0 4px 16px rgba(0,0,0,0.5); }
+}
+
+/* Hero: result row slide-in from right */
+@keyframes result-in {
+  from { opacity: 0; transform: translateX(14px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+/* Hero: red vertical scan line on BEFORE pane */
+@keyframes scan-vert {
+  0%   { top: -3px; opacity: 0; }
+  4%   { opacity: 0.9; }
+  26%  { top: calc(100% + 3px); opacity: 0; }
+  100% { top: calc(100% + 3px); opacity: 0; }
+}
+
+/* Hero: background glow pulse */
+@keyframes glow-pulse {
+  0%, 100% { opacity: 0.55; transform: scale(1); }
+  50%       { opacity: 0.9;  transform: scale(1.08); }
+}
+
+/* ── btn-17 — Uiverse.io by doniaskima ──────────────────────────────── */
+.btn-17,
+.btn-17 *,
+.btn-17 :after,
+.btn-17 :before,
+.btn-17:after,
+.btn-17:before {
+  border: 0 solid;
+  box-sizing: border-box;
+}
+
+.btn-17 {
+  -webkit-tap-highlight-color: transparent;
+  -webkit-appearance: button;
+  background-color: #000;
+  background-image: none;
+  color: #fff;
+  cursor: pointer;
+  font-family: 'Manrope', sans-serif;
+  font-size: 14px;
+  font-weight: 800;
+  line-height: 1.5;
+  margin: 0;
+  -webkit-mask-image: -webkit-radial-gradient(#000, #fff);
+  padding: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.btn-17:disabled { cursor: default; }
+.btn-17:-moz-focusring { outline: auto; }
+
+.btn-17 svg {
+  display: block;
+  vertical-align: middle;
+}
+
+.btn-17 [hidden] { display: none; }
+
+.btn-17 {
+  border-radius: 99rem;
+  border-width: 2px;
+  padding: 0.8rem 2.6rem;
+  z-index: 0;
+}
+
+.btn-17,
+.btn-17 .text-container {
+  overflow: hidden;
+  position: relative;
+}
+
+.btn-17 .text-container {
+  display: block;
+  mix-blend-mode: difference;
+}
+
+.btn-17 .text {
+  display: block;
+  position: relative;
+}
+
+.btn-17:hover .text {
+  -webkit-animation: move-up-alternate 0.3s forwards;
+  animation: move-up-alternate 0.3s forwards;
+}
+
+@-webkit-keyframes move-up-alternate {
+  0%  { transform: translateY(0);    }
+  50% { transform: translateY(80%);  }
+  51% { transform: translateY(-80%); }
+  to  { transform: translateY(0);    }
+}
+
+@keyframes move-up-alternate {
+  0%  { transform: translateY(0);    }
+  50% { transform: translateY(80%);  }
+  51% { transform: translateY(-80%); }
+  to  { transform: translateY(0);    }
+}
+
+.btn-17:after,
+.btn-17:before {
+  --skew: 0.2;
+  background: #fff;
+  content: "";
+  display: block;
+  height: 102%;
+  left: calc(-50% - 50% * var(--skew));
+  pointer-events: none;
+  position: absolute;
+  top: -104%;
+  transform: skew(calc(150deg * var(--skew))) translateY(var(--progress, 0));
+  transition: transform 0.2s ease;
+  width: 100%;
+}
+
+.btn-17:after {
+  --progress: 0%;
+  left: calc(50% + 50% * var(--skew));
+  top: 102%;
+  z-index: -1;
+}
+
+.btn-17:hover:before { --progress: 100%;   }
+.btn-17:hover:after  { --progress: -102%;  }
+
+/* Gold primary variant — dark panels slide in, text turns gold */
+.btn-17-gold {
+  background-color: var(--gold);
+  color: var(--dark-bg);
+  border-color: var(--gold);
+}
+
+.btn-17-gold:before,
+.btn-17-gold:after {
+  background: var(--dark-bg);
+}
+
+.btn-17-gold .text-container {
+  mix-blend-mode: normal;
+}
+
+.btn-17-gold .text {
+  color: var(--dark-bg);
+  transition: color 0.18s ease;
+}
+
+.btn-17-gold:hover .text {
+  color: var(--gold);
+}
+
+/* Small size — navbar */
+.btn-17-sm {
+  padding: 0.5rem 1.4rem;
+  font-size: 12px;
+}
+
+/* ── Ambient orb drift ─────────────────────────────────────────────── */
+@keyframes orb-drift-1 {
+  0%   { transform: translate(0px,    0px);  }
+  20%  { transform: translate(55px,  -45px); }
+  45%  { transform: translate(-30px,  60px); }
+  70%  { transform: translate(70px,   30px); }
+  100% { transform: translate(0px,    0px);  }
+}
+@keyframes orb-drift-2 {
+  0%   { transform: translate(0px,   0px);  }
+  25%  { transform: translate(-60px, 40px); }
+  55%  { transform: translate(45px, -55px); }
+  80%  { transform: translate(-25px, 65px); }
+  100% { transform: translate(0px,   0px);  }
+}
+
+/* ── Accessibility: reduced motion ─────────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration:       0.01ms !important;
+    animation-iteration-count: 1     !important;
+    transition-duration:      0.01ms !important;
+  }
+}
+
+/* Grain texture drift */
+@keyframes grain-shift {
+  0%   { transform: translate(0,    0);    }
+  10%  { transform: translate(-2%,  -3%);  }
+  20%  { transform: translate(3%,   1%);   }
+  30%  { transform: translate(-1%,  4%);   }
+  40%  { transform: translate(2%,   -2%);  }
+  50%  { transform: translate(-3%,  3%);   }
+  60%  { transform: translate(1%,   -1%);  }
+  70%  { transform: translate(-2%,  2%);   }
+  80%  { transform: translate(3%,   -3%);  }
+  90%  { transform: translate(-1%,  1%);   }
+  100% { transform: translate(0,    0);    }
+}
+

@@ -1,0 +1,278 @@
+Website Copy June 23rd
+PAGE 1 — HOMEPAGE
+Hero Fold
+
+H1: Your firm's intelligence, finally in one place.
+Subtext: Vyas turns the scattered mess of legal work: PDFs on five laptops, instructions buried in
+WhatsApp, the context that lives only in a senior's head, into a single, searchable, intelligent
+system.
+Upload a matter and get an instant synopsis, a built chronology, and clause-level risk analysis.
+The knowledge stays with the firm, even when the people don't.
+Primary CTA: Request early access
+Secondary CTA: See how it works
+
+The Problem Fold
+H2: Legal knowledge is everywhere, and nowhere.
+Every firm runs on knowledge that isn't written down:
+●​
+●​
+●​
+●​
+
+The strategy lives in a senior's head
+The history lives in an email thread
+The "final" draft is one of nine files called final_v3_FINAL
+And when someone leaves, a piece of the firm leaves with them
+
+It works, until a matter lands on a desk 20 minutes before it's needed, or an associate burns three
+days reading contracts before the first call.
+
+The tools meant to fix this usually add to the problem. A new case-management system is one
+more thing to maintain. A generic AI tool hallucinates a citation and breaks trust in an afternoon.
+Nothing actually holds the firm's intelligence in one place and makes it usable.
+That's the gap Vyas closes.
+
+The Solution Fold
+H2: From scattered files to active intelligence.
+Vyas is a legal-native AI system built on a proprietary file format: LDX.
+This re-engineers your documents into something the firm can actually use. Not a folder. A living,
+addressable archive where every clause, every date, and every version has a place, and where AI
+works on top without making things up.
+It's the difference between storing your work and putting it to work.
+
+The Feature Fold
+How It Works
+Find anything. Know everything
+1. Structured Storage — The Living Archive
+Stop uploading. Start building.
+●​ Replace the shopping bag of messy PDFs with an addressable, versioned archive in the
+LDX format
+●​ Every draft tracked by version the "final" is never in doubt again
+
+2. Case Synopsis: The Crux
+The full picture in seconds, not days.
+
+●​ Vyas reads the matter and surfaces the facts, obligations, and key details that matter
+●​ Senior partner or first-day intern, everyone starts from the same context
+
+3. Intelligent Case Diary
+Every deadline, mapped to its source.
+●​ Deadlines, filing dates, and follow-ups linked directly to the case files they belong to
+●​ No more juggling spreadsheets and WhatsApp threads. Nothing slips through the cracks
+Built for the moment it matters.
+
+4. Automated List of Events
+Reconstruct the full chronology, instantly.
+●​ Turn thousands of pages into a clear, chronological story automatically
+●​ Spot gaps in seconds and walk in prepared: a hearing, a closing, or a board call
+
+5. Proofreading & Risk Analysis
+Find the liability before it finds you.
+●​ Scan entire document stacks for risky clauses and indemnity traps, each flagged with a
+citation
+●​ Every flag comes with a human-in-the-loop review step, so judgment stays with the lawyer
+
+6. AI Associates
+Assistants that understand legal logic, not just patterns.
+●​ Trained assistants loaded with your matter's full context, so they answer with the case in
+mind
+●​ Grounded in your documents and built to not hallucinate, not a generic chatbot
+Knowledge that stays. Expertise that pays.
+
+7. Team Workspaces
+The firm's brain, synced and secure.
+●​ Access-controlled workspaces where files, communications, and strategy stay together
+●​ When someone leaves, the next person picks up the full history, not a blank page
+
+8. The Vyas Marketplace
+Don't just use your expertise, monetize it.
+●​ Train specialized Associate bots on your own legal patterns
+●​ Share or sell them to the community — a closed ecosystem where the best work gets
+rewarded
+
+The Trust Fold
+H2: Built for how lawyers actually have to work.
+You stay in control.
+Vyas drafts, analyzes, and surfaces — but a qualified lawyer reviews and owns every output
+before it goes anywhere. Human-in-the-loop isn't a feature we added; it's how the product is built.
+
+Your data is yours.
+Vyas acts as your data fiduciary. Client files aren't used to train anyone else's model, and
+clause-level access controls mean information never leaks across matters or workspaces.
+
+No hallucinated law.
+Because Vyas works on top of your structured documents, not a generic model guessing from
+memory, answers are grounded in your actual files, with citations back to the source.
+
+Closing CTA
+H2: Your firm already has the intelligence. Vyas just puts it to work.
+Be one of the first firms to build on Vyas.
+Primary CTA: Request early access
+Secondary CTA: Talk to the team
+
+PAGE 2 — ABOUT US
+Hero Fold
+
+H1: We're building the system Indian law has been
+working without.
+Subtext: Every other profession got its software. Law got a folder of PDFs and a group chat. Vyas
+is changing that — starting with the firms doing the hardest, highest-stakes work in the country.
+
+The Origin Fold
+H2: It started with a simple, annoying truth.
+A lawyer's most valuable asset, their judgment, their history with a matter, the way they read a
+clause has almost nowhere to live.
+It sits in their head, their inbox, their personal laptop. When they're in the room, the firm is brilliant.
+When they're not, the firm is searching a Drive folder.
+We looked at this and asked a question that turned out to be much bigger than it sounded: what
+if legal documents worked more like code than like paper? Addressable. Versioned. Structured
+so that a machine could genuinely understand them, and a person could genuinely trust the
+result.
+
+That question became LDX, a file format built specifically for legal work. And LDX became Vyas: a
+system that holds a firm's entire intelligence and makes it usable by everyone in it.
+
+What Makes It Different Fold
+H2: Most legal AI is a chatbot bolted onto a search bar. This isn't
+that.
+The reason generic AI fails in law is simple: it guesses. It reads a prompt, predicts plausible text,
+and sometimes invents a case that never existed. In a profession where one wrong citation can
+lose a client or a matter, plausible isn't good enough.
+Vyas takes a different path. We structure the document first, then let AI work on top of that
+structure. The intelligence is grounded in your actual files, clause by clause. The result is a
+system that's fast and trustworthy — not one at the expense of the other.
+That structured layer is also what makes everything else possible: instant synopses, automatic
+chronologies, risk analysis with real citations, and a marketplace where lawyers can package and
+sell their own expertise.
+
+Who We Are Fold
+H2: Who We Are
+A team that knows both sides of the problem.
+Vyas is built by engineers who've shipped serious systems and lawyers who've lived the daily
+reality we're fixing. That combination matters more than it sounds. The product isn't an engineer's
+guess at what law needs, and it isn't a lawyer's wish list an engineer couldn't build.
+It's the overlap and that's where the useful stuff lives.
+We work closely with practicing litigators and corporate lawyers who pressure-test every decision
+against how firms actually operate: how matters really get staffed, how tools really get bought,
+what "good enough" actually means when you're walking into a hearing.
+
+Where We're Going Fold
+H2: Where We’re Going
+The intelligence layer for Indian law, and then beyond it.
+We started where the need is sharpest: firms drowning in documents, losing knowledge every
+time someone leaves, doing high-stakes work on infrastructure that hasn't changed in decades.
+But the ambition is bigger. LDX can become the way legal documents are structured, period. The
+marketplace can become the place legal expertise is built, shared, and rewarded. And the
+languages, the practice areas, and the markets all expand from there.
+We're early. That's the point. The firms that build on Vyas now help shape what it becomes.
+
+CTA
+H2: Come build the early version with us.
+Primary CTA: Request early access
+Secondary CTA: Get in touch
+
+PAGE 3 — PRICING
+Hero
+
+H1: Simple, usage-based pricing. Built for firms of
+every size.
+Subtext: Vyas is priced on what you actually use, not on how many seats you fill. Add your whole
+team, invite your clients to view a matter, spin up as many workspaces as you need.
+You pay for the work the system does, not for the number of people watching it happen.
+
+How Pricing Works
+H2: One pool of credits for your whole firm.
+Vyas runs on credits, held at the organization level. Every user and every workspace in your firm
+draws from the same shared pool, so you're never penalized for adding a colleague or showing a
+matter to a client.
+Credits are consumed when the system does real work for you: building a chronology, running a
+risk analysis, talking to an AI Associate, processing a document. Lighter tasks cost less; heavier AI
+work costs a little more. You can always top up if you need a burst, and top-up credits carry
+forward until you use them.
+
+Plans
+Free
+₹0 / month For solo practitioners, early pilots, and small teams getting started.
+●​
+●​
+●​
+●​
+
+4,000 credits every month
+Full access to core features: storage, synopsis, chronology, risk analysis, AI Associates
+Organization-level credits — add as many users and workspaces as you like
+Designed so a genuine one- or two-lawyer practice can work on it, every day
+
+CTA: Start free
+
+Pro
+[CONFIRM: ₹___ / month] For active firms and in-house teams using Vyas as part of daily work.
+●​ 14,000 credits every month
+●​ Everything in Free, with room for serious, regular use — research, repeated document
+processing, timelines, risk review across matters
+●​ Organization-level credits shared across your whole team
+●​ Top-up credit packs available when you need them, carried forward until used
+CTA: Upgrade to Pro
+
+[ Suporno Chaudhury need you to confirm before publishing: (1) the rupee price of Pro; (2)
+whether credits are flat at the org level — as the pricing doc states — or per-seat, as the June 16
+call suggested. Ideally we can lock these two before this page goes live, because they change
+the buyer's math entirely.]
+
+Charter Program
+Invite-only · 6 months For founding firms helping shape what Vyas becomes.
+●​
+●​
+●​
+●​
+
+15,000 credits every month for six months
+Direct line to the team building the product
+Your feedback directly shapes the roadmap
+A front-row seat — and a say — in the early product
+
+CTA: Apply to the Charter Program
+
+Credit Packs
+Need more in a busy month? Top up anytime. Add credit packs on top of any plan, in blocks of
+1,000 credits. Packs sit on top of your monthly allocation and carry forward until you use them —
+so nothing you pay for goes to waste.
+[CONFIRM: price per 1,000-credit pack.]
+
+What Uses Credits
+H2: Clear about what costs what.
+You're never charged for adding people or creating workspaces. Credits are only used when the
+system does AI or processing work for you. Here's roughly how it breaks down, lighter work is
+cheaper, heavier AI work costs a little more:
+●​ Uploading & indexing documents — lowest cost (deliberately — we never want price to
+stop you building your archive)
+●​ Building a chronology / list of events — low cost
+●​ Risk analysis — moderate cost
+●​ Planning AI assists — moderate cost
+
+●​ AI Associate (research chat) — highest cost (it's the heaviest AI work)
+[ Suporno Chaudhury need you to confirm should this page say what happens when an org runs
+out of credits? Current build records usage but does NOT hard-stop the action. Until enforcement
+exists, we should NOT imply the product blocks you at zero. Safest line for now: "Running low?
+Top up anytime, or your allowance refreshes next cycle." Avoid promising hard limits or overage
+protection that doesn't exist yet.]
+You can add this bit.
+
+FAQ
+Do I pay per user? No. Credits belong to your organization, not to individuals. Add your whole
+team — and even invite clients to view a matter — without changing what you pay.
+What happens when I run out of credits? [CONFIRM exact answer with Suprono — see note
+above. Placeholder: "Your allowance refreshes at the start of each cycle, and you can top up
+anytime if you need more before then."]
+Can I use Vyas for free? Yes. The Free plan includes 4,000 credits every month and full access to
+core features. A genuine small practice can run on it indefinitely.
+Do top-up credits expire? No. Credit packs carry forward until you use them.
+How is this different from paying per seat? Per-seat pricing punishes you for growing your team.
+Vyas doesn't. You pay for the work the system does — so the cost tracks your actual usage, not
+your headcount.
+
+Closing CTA
+H2: Start free. Grow when you're ready.
+Primary CTA: Start free Secondary CTA: Talk to the team about the Charter Program
+
+
